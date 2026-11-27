@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**Anamika-3/Anamika-3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# My First Project 🚀
 
-Here are some ideas to get you started:
+## About This Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is my first practical project on GitHub.
+
+I created this repository to learn how to manage projects, organize files, write documentation, and track changes using GitHub.
+
+## Objectives
+
+- Learn GitHub repository management
+- Understand README documentation
+- Practice uploading and editing files
+- Learn commit history
+- Build practical project management skills
+
+## Tools Used
+
+- GitHub
+- Markdown
+
+## Project Status
+
+Learning in Progress 🌱
+
+## Author
+
+Anamika Hossen
+
+[Connect with me on LinkedIn](https://www.linkedin.com/)
+
+
